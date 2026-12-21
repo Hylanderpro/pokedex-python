@@ -1,0 +1,10 @@
+001|Leafling|Grass|80|45|50|40|002
+002|Vinepaw|Grass|95|60|65|55|003
+003|Thornmane|Grass|110|75|85|70|-
+004|Flamelet|Fire|45|50|40|60|005
+005|Emberclaw|Fire|65|65|55|75|006
+006|Solarfang|Fire|90|85|70|90|-
+007|Ripplet|Water|55|45|60|45|008
+008|Tidefin|Water|80|65|80|55|-
+009|Voltkit|Electric|45|55|35|80|-
+010|Pebblin|Rock|60|40|85|25|-
