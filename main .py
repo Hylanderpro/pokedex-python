@@ -1,5 +1,3 @@
-# P11 Creature Index - AI practice example
-# Each creature is a list. These are its eight positions, from 0 to 7.
 NO, NAME, TYPE, HP, ATTACK, DEFENCE, SPEED, NEXT = range(8)
 STATS = ["HP", "Attack", "Defence", "Speed"]
 BEATS = {"Fire":"Grass", "Water":"Fire", "Grass":"Water", "Electric":"Water", "Rock":"Fire"}
@@ -122,7 +120,6 @@ def evolution():
         print(key, dex[key][NAME])
 
 def battle(a, b):
-    # Make copies so a battle cannot change the saved HP.
     a = a.copy()
     b = b.copy()
     if int(b[SPEED]) > int(a[SPEED]):
